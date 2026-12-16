@@ -1,0 +1,40 @@
+Return-Path: <news@contosobank.example>
+Received: from mail.contosobank.example (mail.contosobank.example
+ [192.0.2.25]) by mx.example.org (Postfix) with ESMTPS id 1A2B3; Mon, 14 Dec
+ 2026 08:00:04 +0000
+Received: from app01.contosobank.example (app01.contosobank.example
+ [10.20.0.5]) by mail.contosobank.example with ESMTP; Mon, 14 Dec 2026
+ 08:00:01 +0000
+Authentication-Results: mx.example.org; spf=pass
+ smtp.mailfrom=contosobank.example; dkim=pass header.d=contosobank.example;
+ dmarc=pass header.from=contosobank.example
+From: "Contoso Bank Newsletter" <news@contosobank.example>
+To: customer@example.org
+Subject: Your December statement is ready
+Date: Mon, 14 Dec 2026 08:00:01 +0000
+Message-ID: <n-1214@mail.contosobank.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3190929283276225152=="
+
+--===============3190929283276225152==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Your December statement is ready. View it any time in the Contoso Bank app or=
+ here: https://www.contosobank.example/statements
+
+Thank you for banking with us.
+
+--===============3190929283276225152==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello,</p><p>Your December statement is ready.</p><p><a href=
+=3D"https://www.contosobank.example/statements">View statement</a></p></body>=
+</html>
+
+--===============3190929283276225152==--

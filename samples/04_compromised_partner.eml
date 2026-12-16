@@ -1,0 +1,40 @@
+Return-Path: <priya.nair@partnerfirm.example>
+Received: from mail.partnerfirm.example (mail.partnerfirm.example
+ [192.0.2.88]) by mx.example.org (Postfix) with ESMTPS id 5E6F7; Tue, 15 Dec
+ 2026 09:30:12 +0000
+Authentication-Results: mx.example.org; spf=pass
+ smtp.mailfrom=partnerfirm.example; dkim=pass header.d=partnerfirm.example;
+ dmarc=pass header.from=partnerfirm.example
+From: "Priya Nair" <priya.nair@partnerfirm.example>
+To: analyst@example.org
+Subject: Shared: Q4 budget review
+Date: Tue, 15 Dec 2026 09:30:00 +0000
+Message-ID: <q4share-889@mail.partnerfirm.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8361393351773663555=="
+
+--===============8361393351773663555==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi,
+
+Please review the shared Q4 budget file and sign in to view it. Action requir=
+ed before the Friday meeting.
+
+https://docs-share-review.example/view?file=3DQ4
+
+Thanks, Priya
+
+--===============8361393351773663555==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hi,</p><p>Please review the shared Q4 budget file and sign in =
+to view it. Action required before the Friday meeting.</p><p><a href=3D"https=
+://docs-share-review.example/view?file=3DQ4">https://partnerfirm.example/docs=
+/Q4.pdf</a></p><p>Thanks, Priya</p></body></html>
+
+--===============8361393351773663555==--
