@@ -3,8 +3,8 @@
 | Field | Value |
 |---|---|
 | Case ID | PH-YYYYMMDD-001 |
-| Date of analysis | |
-| Analyst | |
+| Date of analysis | 16-12-2026|
+| Analyst | Shivling Jangam|
 | Evidence file | |
 | Evidence SHA-256 | (run `shasum -a 256 file.eml` on a Mac) |
 
