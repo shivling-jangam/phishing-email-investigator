@@ -1,5 +1,7 @@
 # 🎣 Phishing Email Investigator
 
+🔴 **Live demo:** [Open the app] (https://phishing-email-investigator-apuvlrq3uuttzlya4qo3rm.streamlit.app)
+
 A beginner-friendly SOC project: investigate a suspicious email like a Tier-1 analyst.
 It reads an email file (`.eml`), checks the sender and headers, reviews the links **without opening them**,
 scores the risk, maps it to MITRE ATT&CK and writes an incident report.
