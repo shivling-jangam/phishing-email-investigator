@@ -67,3 +67,11 @@ _Add screenshots here: `![summary](docs/summary.png)`_
 
 ## Disclaimer
 Educational project. Scores are simple heuristics, not a replacement for a real email security gateway.
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
